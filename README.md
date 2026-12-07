@@ -72,7 +72,7 @@ Akoya operates a tokenized, consumer-permissioned data-access network for US ope
 
 Everything profiled for Akoya is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/akoya/](https://apis.io/providers/akoya/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (12)
 
 - [Akoya Accounts API](https://apis.io/apis/akoya/accounts-api/) — FDX-aligned REST endpoints returning the list of a consumer's permissioned accounts and detailed account information (account identifiers, type, status,…
 - [Akoya Balances API](https://apis.io/apis/akoya/balances-api/) — Returns real-time and available balance information for a consumer's permissioned accounts across the Akoya network. Balances are exposed as FDX-aligned…
@@ -85,16 +85,41 @@ Everything profiled for Akoya is published on APIs.io rather than in this reposi
 - [Akoya Consent API](https://apis.io/apis/akoya/consent-api/) — Platform/service API for managing consumer consent grants across the Akoya network, letting data recipients look up and manage the consent records that…
 - [Akoya Apps Management API](https://apis.io/apis/akoya/apps-management-api/) — Platform/service API for creating and managing a data recipient's applications on the Akoya network — registering apps, managing client credentials and…
 - [Akoya Notifications API](https://apis.io/apis/akoya/notifications-api/) — Platform/service API for subscribing to and receiving operational notifications about the Akoya network, such as data-provider outages and availability…
+- [Akoya API](https://apis.io/apis/akoya/akoya-api/) — Akoya API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Akoya Notifications Webhooks](https://apis.io/asyncapis/akoya/akoya-notifications-webhooks/)
+- [Akoya Webhooks](https://apis.io/asyncapis/akoya/akoya-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetAccountsInfoVersionProvideridResponse](https://apis.io/schemas/akoya/akoya-get-accounts-info-version-providerid-response/)
+- [GetCustomersVersionProvideridCurrentResponse](https://apis.io/schemas/akoya/akoya-get-customers-version-providerid-current-response/)
+- [GetPaymentsVersionProvideridAccountidPaymentNetworksResponse](https://apis.io/schemas/akoya/akoya-get-payments-version-providerid-accountid-payment-networks-response/)
+- [GetStatementsVersionProvideridAccountidResponse](https://apis.io/schemas/akoya/akoya-get-statements-version-providerid-accountid-response/)
+- [GetTaxlotsVersionProvideridAccountidHoldingidResponse](https://apis.io/schemas/akoya/akoya-get-taxlots-version-providerid-accountid-holdingid-response/)
+- [GetTransactionsVersionProvideridAccountidResponse](https://apis.io/schemas/akoya/akoya-get-transactions-version-providerid-accountid-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Akoya Context](https://apis.io/jsonld/akoya/akoya-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Akoya API Rules](https://apis.io/rules/akoya/akoya-rules/)
 
 #### Security (3)
 
